@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <em>Pensado e realizado em prol da comunidade de FreeFire, por KellerSS.</em>
+  <em>Pensado e realizado em prol da comunidade de FreeFire, por Júliazzxy.</em>
 </p>
 
 
@@ -147,4 +147,3 @@ Copyright JÚLIAZZXY © 2025-2030.<br />
 <div align="left">
 </div>
 
-<img src="https://i.imgur.com/NnWf7Fm.png" alt="line break" width="100%" height="3px">
